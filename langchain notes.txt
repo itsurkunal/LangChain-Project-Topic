@@ -1,0 +1,38 @@
+langchain commands
+
+Step 1:
+uv init -  initializing working repository(Get basic information and it will take recent models/updates)
+Step 2:
+uv vevn - (creating virtual environment)
+Step 3:
+.venv\Scripts\activate - For activation of above venv
+Step 4: 
+Now cretae a new requirements.txt file
+add these :- 
+langchain
+langchain_community
+langchain-openai
+langchain-grok
+python-dotenv
+langchain-google-genai
+
+Step 5: 
+uv add -r requirements.txt  - Install all the requirements
+
+Step 6: 
+See the installed changes in file: pyproject.toml
+
+Step 7:
+Create a new file .env 
+Also create some API Keys
+OPENAI_API_KEY = "your-openai-api-key"
+GROQ_API_KEY = "your-groq-api-key"
+GOOGLE_API_KEY = "your-google-api-key"
+
+Step 8:
+If you want to add any library -      uv add libraryName 
+If you want to add any requirements - uv add -r requirements.txt
+
+For ex- uv add langchain
+
+Step 9:
